@@ -1,0 +1,72 @@
+rep 1 fold 1 
+rep 1 fold 2 
+rep 1 fold 3 
+rep 1 fold 4 
+rep 1 fold 5 
+rep 1 fold 6 
+rep 1 fold 7 
+rep 1 fold 8 
+rep 1 fold 9 
+rep 1 fold 10 
+rep 2 fold 1 
+rep 2 fold 2 
+rep 2 fold 3 
+rep 2 fold 4 
+rep 2 fold 5 
+rep 2 fold 6 
+rep 2 fold 7 
+rep 2 fold 8 
+rep 2 fold 9 
+rep 2 fold 10 
+rep 3 fold 1 
+rep 3 fold 2 
+rep 3 fold 3 
+rep 3 fold 4 
+rep 3 fold 5 
+rep 3 fold 6 
+rep 3 fold 7 
+rep 3 fold 8 
+rep 3 fold 9 
+rep 3 fold 10 
+rep 4 fold 1 
+rep 4 fold 2 
+rep 4 fold 3 
+rep 4 fold 4 
+rep 4 fold 5 
+rep 4 fold 6 
+rep 4 fold 7 
+rep 4 fold 8 
+rep 4 fold 9 
+rep 4 fold 10 
+rep 5 fold 1 
+rep 5 fold 2 
+rep 5 fold 3 
+rep 5 fold 4 
+rep 5 fold 5 
+rep 5 fold 6 
+rep 5 fold 7 
+rep 5 fold 8 
+rep 5 fold 9 
+rep 5 fold 10 
+
+== Validacion cruzada 10-fold x 5 ==
+  tau   metric KUMAR_sep Koenker_rq_logit UGHN_sep UTPN_sep UTPN_single  UW_sep
+ 0.10 coverage   0.09338          0.10260  0.09126  0.10395     0.10193 0.09598
+ 0.25 coverage   0.20405          0.25616  0.16972  0.21393     0.21393 0.18648
+ 0.50 coverage   0.53834          0.49329  0.45770  0.47464     0.47464 0.46241
+ 0.75 coverage   0.78469          0.74563  0.79680  0.73428     0.73428 0.76529
+ 0.90 coverage   0.91692          0.89078  0.98731  0.91959     0.91825 0.96579
+ 0.10  pinball   0.01082          0.00976  0.00974  0.00929     0.00925 0.00950
+ 0.25  pinball   0.01774          0.01672  0.01795  0.01664     0.01659 0.01728
+ 0.50  pinball   0.02108          0.02090  0.02239  0.02103     0.02103 0.02159
+ 0.75  pinball   0.01739          0.01712  0.01812  0.01705     0.01710 0.01735
+ 0.90  pinball   0.01002          0.00992  0.01266  0.00953     0.00957 0.01060
+ 0.10     rmse   0.10763          0.08649  0.09489  0.08573     0.08533 0.09081
+ 0.25     rmse   0.07196          0.06399  0.07562  0.06681     0.06662 0.07144
+ 0.50     rmse   0.05262          0.05308  0.05662  0.05333     0.05333 0.05469
+ 0.75     rmse   0.06720          0.06241  0.07316  0.06179     0.06187 0.06699
+ 0.90     rmse   0.09383          0.08546  0.13572  0.08981     0.08999 0.11210
+
+== Log-score predictivo total (promedio sobre repeticiones; mayor es mejor) ==
+  KUMAR_sep    UGHN_sep    UTPN_sep UTPN_single      UW_sep 
+     413.24      309.01      441.50      441.50      393.50 

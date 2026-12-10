@@ -1,0 +1,45 @@
+suppressMessages({library(survival); library(numDeriv)}); options(warn = -1)
+source("R/models.R"); source("R/sim_functions.R")
+load("data/sdac.rda"); load("data/water.rda"); water <- as.data.frame(water)
+y <- sdac$rcd; z <- -log(y); n <- length(y)
+Xraw <- data.frame(age = sdac$age, male = (sdac$gender == "M") * 1, chemo = sdac$chemo)
+ctr <- colMeans(Xraw); scl <- c(age = 10, male = 1, chemo = 1)
+Xs <- sweep(sweep(as.matrix(Xraw), 2, ctr), 2, scl, "/"); X <- cbind("(Intercept)" = 1, Xs); k <- ncol(X)
+cat("sdac summary y:", round(range(y),3), median(y), "\n"); print(table(sdac$chemo)); print(table(sdac$gender))
+fUW <- fit_qr(y, X, .5, "UW", "loglog", hessian = TRUE)
+cat("UW loglog logLik", fUW$logLik, "\n"); print(cbind(est = fUW$par, se = sqrt(diag(fUW$vcov))))
+cat("UW shape", exp(fUW$par[k+1]), " CI ", exp(fUW$par[k+1] + c(-1.96,1.96)*sqrt(fUW$vcov[k+1,k+1])), "\n")
+sv <- survreg(Surv(z) ~ Xs, dist = "weibull")
+cat("survreg loglik + sum z:", sv$loglik[2] + sum(z), "  coef:", coef(sv), " shape 1/scale:", 1/sv$scale, "\n")
+fUWl <- fit_qr(y, X, .5, "UW", "logit", hessian = FALSE); cat("UW logit", fUWl$logLik, "\n")
+## UTPN ML slopes SE (expected info at ML)
+fM <- fit_ll(z, X); print(cbind(fM$par, sqrt(diag(info_inv(X, fM$par[k+1])))))
+## figure: UW log-log centiles with delta bands (numDeriv)
+qfun <- function(th, x, pp) { mu <- exp(-exp(-sum(x * th[1:k]))); quw(pp, mu, exp(th[k+1]), .5) }
+## delta on log(-log Q) scale
+zf <- function(th, x, pp) log(-log(qfun(th, x, pp)))
+ages <- seq(min(sdac$age), max(sdac$age), length.out = 60)
+pdf("results/fig_sdac_centiles.pdf", width = 10, height = 4.5); par(mfrow = c(1, 2), mar = c(4, 4, 2, 1))
+for (ch in 0:1) { sel <- sdac$chemo == ch
+  plot(sdac$age[sel], y[sel], pch = 16, cex = 0.6, col = "grey55", ylim = c(0.2, 1), xlab = "Age (years)",
+       ylab = "Recovery rate of viable CD34+ cells", main = ifelse(ch == 0, "One-day protocol", "Three-day protocol"))
+  for (pp in c(0.1, 0.25, 0.5, 0.75, 0.9)) {
+    Q <- t(sapply(ages, function(a) { x <- (c(1, a, 1, ch) - c(0, ctr)) / c(1, scl)
+      ze <- zf(fUW$par, x, pp); g <- grad(function(t) zf(t, x, pp), fUW$par); se <- sqrt(drop(t(g) %*% fUW$vcov %*% g))
+      c(exp(-exp(ze)), exp(-exp(ze + 1.96 * se)), exp(-exp(ze - 1.96 * se))) }))
+    if (pp %in% c(0.1, 0.9)) polygon(c(ages, rev(ages)), c(Q[, 2], rev(Q[, 3])), col = adjustcolor("steelblue", .25), border = NA)
+    lines(ages, Q[, 1], lwd = ifelse(pp == .5, 2, 1)); text(max(ages), tail(Q[, 1], 1), pp, pos = 4, cex = .6, xpd = TRUE) } }
+dev.off()
+cat("sex in sdac men count:", sum(Xraw$male), "\n")
+## water
+yw <- water$phpws; zw <- -log(yw)
+Xw <- cbind(1, scale(data.frame(mhdi = water$mhdi, region = water$region, lpop = log(water$pop))))
+cat("water median", median(yw), " prop>0.99", mean(yw > 0.99), "\n")
+for (m in c("UTPN","UW")) for (lk in c("logit","loglog")) cat("water", m, lk, fit_qr(yw, Xw, .5, m, lk, hessian = FALSE)$logLik, "\n")
+fl <- fit_ll(zw, Xw); cat("water UTPN loglog direct: lambda", fl$par[5], " loglik(y)", fl$logLik + sum(zw), "\n")
+e <- exp_fit(zw, Xw); cat("boundary loglik y", e$logLik + sum(zw), " R", e$R, "\n")
+Gam <- function(z, X) { e <- exp_fit(z, X); Xt <- X[, -1, drop = FALSE]; w <- z * exp(-drop(Xt %*% e$coef[-1]))
+  R <- mean(w^2) / mean(w)^2; p1 <- w / sum(w); p2 <- w^2 / sum(w^2)
+  g <- R * (-2 * colSums(p2 * Xt) + 2 * colSums(p1 * Xt)); xb <- colSums(p1 * Xt); Q <- crossprod(Xt * sqrt(p1)) - tcrossprod(xb)
+  c(R = R, Gamma = drop(t(g) %*% solve(Q, g)) / 4) }
+print(Gam(zw, Xw)); print(Gam(z, X))

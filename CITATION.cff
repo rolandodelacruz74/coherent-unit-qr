@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "coherent-unit-qr: code for Coherent parametric quantile regression for bounded outcomes"
+authors:
+  - family-names: "de la Cruz"
+    given-names: "Rolando"
+  - family-names: "Galarza"
+    given-names: "Christian E."
+  - family-names: "Ochoa"
+    given-names: "Jorge R."
+  - family-names: "Salinas"
+    given-names: "Hugo S."
+license: MIT
+repository-code: "https://github.com/rolandodelacruz74/coherent-unit-qr"
+preferred-citation:
+  type: article
+  title: "Coherent parametric quantile regression for bounded outcomes: the log-log link in the power-quantile class"
+  authors:
+    - family-names: "de la Cruz"
+      given-names: "Rolando"
+    - family-names: "Galarza"
+      given-names: "Christian E."
+    - family-names: "Ochoa"
+      given-names: "Jorge R."
+    - family-names: "Salinas"
+      given-names: "Hugo S."
+  year: 2026

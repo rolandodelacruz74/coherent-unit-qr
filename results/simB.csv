@@ -1,0 +1,151 @@
+"method","p","rmse","dgp","n"
+"Kumaraswamy (separate)",0.1,0.108535170194096,"UTPN-LL",100
+"Linear QR, logit(y)",0.1,0.0397084723635569,"UTPN-LL",100
+"Linear QR, loglog(y)",0.1,0.0383510529613971,"UTPN-LL",100
+"UTPN-LL (single)",0.1,0.0312386967644937,"UTPN-LL",100
+"UTPN-logit (separate)",0.1,0.0330322632298818,"UTPN-LL",100
+"Kumaraswamy (separate)",0.5,0.0547482672314725,"UTPN-LL",100
+"Linear QR, logit(y)",0.5,0.037048265722178,"UTPN-LL",100
+"Linear QR, loglog(y)",0.5,0.0374552792462972,"UTPN-LL",100
+"UTPN-LL (single)",0.5,0.0266607663354068,"UTPN-LL",100
+"UTPN-logit (separate)",0.5,0.0269381962492009,"UTPN-LL",100
+"Kumaraswamy (separate)",0.9,0.0388362322037131,"UTPN-LL",100
+"Linear QR, logit(y)",0.9,0.0357757080545052,"UTPN-LL",100
+"Linear QR, loglog(y)",0.9,0.0362299155914392,"UTPN-LL",100
+"UTPN-LL (single)",0.9,0.0144625975668149,"UTPN-LL",100
+"UTPN-logit (separate)",0.9,0.0143998111352538,"UTPN-LL",100
+"Kumaraswamy (separate)",0.1,0.110110070740251,"UTPN-LL",300
+"Linear QR, logit(y)",0.1,0.0251761882541308,"UTPN-LL",300
+"Linear QR, loglog(y)",0.1,0.0219197543179532,"UTPN-LL",300
+"UTPN-LL (single)",0.1,0.0179501386510437,"UTPN-LL",300
+"UTPN-logit (separate)",0.1,0.0212349166116342,"UTPN-LL",300
+"Kumaraswamy (separate)",0.5,0.0505124827511952,"UTPN-LL",300
+"Linear QR, logit(y)",0.5,0.0227239952772797,"UTPN-LL",300
+"Linear QR, loglog(y)",0.5,0.0220092212192538,"UTPN-LL",300
+"UTPN-LL (single)",0.5,0.0154491806443747,"UTPN-LL",300
+"UTPN-logit (separate)",0.5,0.0163837053394285,"UTPN-LL",300
+"Kumaraswamy (separate)",0.9,0.0231454031469909,"UTPN-LL",300
+"Linear QR, logit(y)",0.9,0.0212183616356737,"UTPN-LL",300
+"Linear QR, loglog(y)",0.9,0.0215526956331615,"UTPN-LL",300
+"UTPN-LL (single)",0.9,0.0079574948574322,"UTPN-LL",300
+"UTPN-logit (separate)",0.9,0.00791715031242229,"UTPN-LL",300
+"Kumaraswamy (separate)",0.1,0.16241965275988,"UTPN-logit",100
+"Linear QR, logit(y)",0.1,0.0375069832641593,"UTPN-logit",100
+"Linear QR, loglog(y)",0.1,0.0397839372627787,"UTPN-logit",100
+"UTPN-LL (single)",0.1,0.0329576179124265,"UTPN-logit",100
+"UTPN-logit (separate)",0.1,0.0307481049795256,"UTPN-logit",100
+"Kumaraswamy (separate)",0.5,0.0745726378020386,"UTPN-logit",100
+"Linear QR, logit(y)",0.5,0.0461750676772799,"UTPN-logit",100
+"Linear QR, loglog(y)",0.5,0.0484796457172715,"UTPN-logit",100
+"UTPN-LL (single)",0.5,0.0371658360715302,"UTPN-logit",100
+"UTPN-logit (separate)",0.5,0.0323730247488962,"UTPN-logit",100
+"Kumaraswamy (separate)",0.9,0.070704213970917,"UTPN-logit",100
+"Linear QR, logit(y)",0.9,0.0650255992561131,"UTPN-logit",100
+"Linear QR, loglog(y)",0.9,0.0670316021698234,"UTPN-logit",100
+"UTPN-LL (single)",0.9,0.0315380549620739,"UTPN-logit",100
+"UTPN-logit (separate)",0.9,0.0298895738407258,"UTPN-logit",100
+"Kumaraswamy (separate)",0.1,0.166675522565093,"UTPN-logit",300
+"Linear QR, logit(y)",0.1,0.0235090475992061,"UTPN-logit",300
+"Linear QR, loglog(y)",0.1,0.0255175434030328,"UTPN-logit",300
+"UTPN-LL (single)",0.1,0.0221236992132131,"UTPN-logit",300
+"UTPN-logit (separate)",0.1,0.0193995863848889,"UTPN-logit",300
+"Kumaraswamy (separate)",0.5,0.0692422696851869,"UTPN-logit",300
+"Linear QR, logit(y)",0.5,0.0259757605359164,"UTPN-logit",300
+"Linear QR, loglog(y)",0.5,0.0311372783884284,"UTPN-logit",300
+"UTPN-LL (single)",0.5,0.0253208722842306,"UTPN-logit",300
+"UTPN-logit (separate)",0.5,0.0183135808006925,"UTPN-logit",300
+"Kumaraswamy (separate)",0.9,0.0482945542872818,"UTPN-logit",300
+"Linear QR, logit(y)",0.9,0.0400890581768082,"UTPN-logit",300
+"Linear QR, loglog(y)",0.9,0.0426637660537451,"UTPN-logit",300
+"UTPN-LL (single)",0.9,0.0216602388626053,"UTPN-logit",300
+"UTPN-logit (separate)",0.9,0.0190409990435996,"UTPN-logit",300
+"Kumaraswamy (separate)",0.1,0.0278299424366319,"Kumaraswamy",100
+"Linear QR, logit(y)",0.1,0.0478815708287796,"Kumaraswamy",100
+"Linear QR, loglog(y)",0.1,0.0449709836891802,"Kumaraswamy",100
+"UTPN-LL (single)",0.1,0.0422941213804966,"Kumaraswamy",100
+"UTPN-logit (separate)",0.1,0.0501919971257207,"Kumaraswamy",100
+"Kumaraswamy (separate)",0.5,0.022885578021612,"Kumaraswamy",100
+"Linear QR, logit(y)",0.5,0.0315291081740878,"Kumaraswamy",100
+"Linear QR, loglog(y)",0.5,0.0364274144713055,"Kumaraswamy",100
+"UTPN-LL (single)",0.5,0.0710012115815372,"Kumaraswamy",100
+"UTPN-logit (separate)",0.5,0.0709220151777384,"Kumaraswamy",100
+"Kumaraswamy (separate)",0.9,0.0291345952302731,"Kumaraswamy",100
+"Linear QR, logit(y)",0.9,0.0377388235675038,"Kumaraswamy",100
+"Linear QR, loglog(y)",0.9,0.0536026917531571,"Kumaraswamy",100
+"UTPN-LL (single)",0.9,0.178734077777743,"Kumaraswamy",100
+"UTPN-logit (separate)",0.9,0.178606085413644,"Kumaraswamy",100
+"Kumaraswamy (separate)",0.1,0.0203479616251427,"Kumaraswamy",300
+"Linear QR, logit(y)",0.1,0.0294157131025802,"Kumaraswamy",300
+"Linear QR, loglog(y)",0.1,0.0257750112444521,"Kumaraswamy",300
+"UTPN-LL (single)",0.1,0.0270703012277915,"Kumaraswamy",300
+"UTPN-logit (separate)",0.1,0.0338195040191635,"Kumaraswamy",300
+"Kumaraswamy (separate)",0.5,0.013269055311874,"Kumaraswamy",300
+"Linear QR, logit(y)",0.5,0.0185426592032668,"Kumaraswamy",300
+"Linear QR, loglog(y)",0.5,0.0256963437507201,"Kumaraswamy",300
+"UTPN-LL (single)",0.5,0.0695784718650706,"Kumaraswamy",300
+"UTPN-logit (separate)",0.5,0.0708881090223316,"Kumaraswamy",300
+"Kumaraswamy (separate)",0.9,0.0220650346703753,"Kumaraswamy",300
+"Linear QR, logit(y)",0.9,0.0268908772467939,"Kumaraswamy",300
+"Linear QR, loglog(y)",0.9,0.0450971699866358,"Kumaraswamy",300
+"UTPN-LL (single)",0.9,0.185085693859537,"Kumaraswamy",300
+"UTPN-logit (separate)",0.9,0.186117459493438,"Kumaraswamy",300
+"Kumaraswamy (separate)",0.1,0.0686106110170264,"Beta",100
+"Linear QR, logit(y)",0.1,0.0410924660066307,"Beta",100
+"Linear QR, loglog(y)",0.1,0.0382782377250592,"Beta",100
+"UTPN-LL (single)",0.1,0.0302205660530791,"Beta",100
+"UTPN-logit (separate)",0.1,0.033037256799075,"Beta",100
+"Kumaraswamy (separate)",0.5,0.0334235487894806,"Beta",100
+"Linear QR, logit(y)",0.5,0.029706355797681,"Beta",100
+"Linear QR, loglog(y)",0.5,0.0327831241822162,"Beta",100
+"UTPN-LL (single)",0.5,0.0357708074216432,"Beta",100
+"UTPN-logit (separate)",0.5,0.0350393450611344,"Beta",100
+"Kumaraswamy (separate)",0.9,0.0348297652390552,"Beta",100
+"Linear QR, logit(y)",0.9,0.0376049029867904,"Beta",100
+"Linear QR, loglog(y)",0.9,0.041343406005635,"Beta",100
+"UTPN-LL (single)",0.9,0.0709035848044533,"Beta",100
+"UTPN-logit (separate)",0.9,0.0702833193695941,"Beta",100
+"Kumaraswamy (separate)",0.1,0.0698503679025144,"Beta",300
+"Linear QR, logit(y)",0.1,0.0238769006511906,"Beta",300
+"Linear QR, loglog(y)",0.1,0.0210770602623843,"Beta",300
+"UTPN-LL (single)",0.1,0.0176290467790232,"Beta",300
+"UTPN-logit (separate)",0.1,0.0210448028837434,"Beta",300
+"Kumaraswamy (separate)",0.5,0.0285151335102527,"Beta",300
+"Linear QR, logit(y)",0.5,0.0176278445308128,"Beta",300
+"Linear QR, loglog(y)",0.5,0.0216544944191447,"Beta",300
+"UTPN-LL (single)",0.5,0.0285869594745248,"Beta",300
+"UTPN-logit (separate)",0.5,0.02837251911334,"Beta",300
+"Kumaraswamy (separate)",0.9,0.0244640320506868,"Beta",300
+"Linear QR, logit(y)",0.9,0.024139376587951,"Beta",300
+"Linear QR, loglog(y)",0.9,0.029509454124388,"Beta",300
+"UTPN-LL (single)",0.9,0.0766956134049722,"Beta",300
+"UTPN-logit (separate)",0.9,0.0766983025044225,"Beta",300
+"Kumaraswamy (separate)",0.1,0.26853113795432,"UTPN-LL contam.",100
+"Linear QR, logit(y)",0.1,0.0794149901644801,"UTPN-LL contam.",100
+"Linear QR, loglog(y)",0.1,0.0764307106906059,"UTPN-LL contam.",100
+"UTPN-LL (single)",0.1,0.239011677108741,"UTPN-LL contam.",100
+"UTPN-logit (separate)",0.1,0.242120354485875,"UTPN-LL contam.",100
+"Kumaraswamy (separate)",0.5,0.0612543576566426,"UTPN-LL contam.",100
+"Linear QR, logit(y)",0.5,0.039765385896525,"UTPN-LL contam.",100
+"Linear QR, loglog(y)",0.5,0.0398123191072757,"UTPN-LL contam.",100
+"UTPN-LL (single)",0.5,0.0813092127442456,"UTPN-LL contam.",100
+"UTPN-logit (separate)",0.5,0.0820289276694294,"UTPN-LL contam.",100
+"Kumaraswamy (separate)",0.9,0.0368630764318055,"UTPN-LL contam.",100
+"Linear QR, logit(y)",0.9,0.0392002912601556,"UTPN-LL contam.",100
+"Linear QR, loglog(y)",0.9,0.0398723390476281,"UTPN-LL contam.",100
+"UTPN-LL (single)",0.9,0.0261937982106966,"UTPN-LL contam.",100
+"UTPN-logit (separate)",0.9,0.0261419992373754,"UTPN-LL contam.",100
+"Kumaraswamy (separate)",0.1,0.271836350204215,"UTPN-LL contam.",300
+"Linear QR, logit(y)",0.1,0.0583118648655721,"UTPN-LL contam.",300
+"Linear QR, loglog(y)",0.1,0.0546221872299571,"UTPN-LL contam.",300
+"UTPN-LL (single)",0.1,0.240581624739012,"UTPN-LL contam.",300
+"UTPN-logit (separate)",0.1,0.242373099094372,"UTPN-LL contam.",300
+"Kumaraswamy (separate)",0.5,0.0543964414818013,"UTPN-LL contam.",300
+"Linear QR, logit(y)",0.5,0.025803294775947,"UTPN-LL contam.",300
+"Linear QR, loglog(y)",0.5,0.0255691898160796,"UTPN-LL contam.",300
+"UTPN-LL (single)",0.5,0.067786823275027,"UTPN-LL contam.",300
+"UTPN-logit (separate)",0.5,0.0687007504748627,"UTPN-LL contam.",300
+"Kumaraswamy (separate)",0.9,0.0266742854796707,"UTPN-LL contam.",300
+"Linear QR, logit(y)",0.9,0.0216576982943059,"UTPN-LL contam.",300
+"Linear QR, loglog(y)",0.9,0.0219416919743692,"UTPN-LL contam.",300
+"UTPN-LL (single)",0.9,0.0246193555878353,"UTPN-LL contam.",300
+"UTPN-logit (separate)",0.9,0.0246435227320886,"UTPN-LL contam.",300

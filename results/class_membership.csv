@@ -1,0 +1,24 @@
+"model","max_rel_dispersion","in_class"
+"Unit-Weibull",8.76e-13,TRUE
+"Unit-generalized half-normal (E)",2.33e-13,TRUE
+"Unit-generalized half-normal (X)",18.5,FALSE
+"Unit-Birnbaum-Saunders",1.14e-13,TRUE
+"Unit-Burr-XII",65.4,FALSE
+"Unit-Chen",5.43,FALSE
+"Unit-Gompertz",17.6,FALSE
+"Unit-Gumbel",13.6,FALSE
+"Unit-logistic",26.3,FALSE
+"Johnson SB",13.3,FALSE
+"Arcsecant hyperbolic Weibull",4.02,FALSE
+"Log-extended exponential-geometric",35.6,FALSE
+"Kumaraswamy",5.34e+11,FALSE
+"Unit-gamma",2.33e-13,TRUE
+"Log-Lindley",0.715,FALSE
+"Unit-Lindley",3.03,FALSE
+"Vasicek",579,FALSE
+"Transmuted unit-Rayleigh",4.44e-15,TRUE
+"UTPN",2.04e-14,TRUE
+"Unit log-log",9.81e-14,TRUE
+"Unit Burr-Hatke",1.91,FALSE
+"Unit NET (published: log lambda linked, beta and alpha fixed)",1.23,FALSE
+"Unit NET with beta/lambda fixed",7.05e-13,TRUE

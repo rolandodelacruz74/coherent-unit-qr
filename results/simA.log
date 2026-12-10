@@ -1,0 +1,71 @@
+[A 14/84] p=10 rho=0.0 lambda=-1.00 n= 50  noexist=0.004 agree=0.994 slope_cov=0.807 lam_cov=0.326
+[A 15/84] p= 5 rho=0.5 lambda=-1.00 n= 50  noexist=0.014 agree=1.000 slope_cov=0.873 lam_cov=0.667
+[A 16/84] p=10 rho=0.5 lambda=-1.00 n= 50  noexist=0.002 agree=0.998 slope_cov=0.809 lam_cov=0.359
+[A 17/84] p= 5 rho=0.8 lambda=-1.00 n= 50  noexist=0.014 agree=0.998 slope_cov=0.875 lam_cov=0.643
+[A 18/84] p=10 rho=0.8 lambda=-1.00 n= 50  noexist=0.006 agree=0.996 slope_cov=0.796 lam_cov=0.378
+[A 19/84] p= 5 rho=0.0 lambda= 0.75 n= 50  noexist=0.000 agree=1.000 slope_cov=0.892 lam_cov=0.848
+[A 20/84] p=10 rho=0.0 lambda= 0.75 n= 50  noexist=0.000 agree=1.000 slope_cov=0.846 lam_cov=0.676
+[A 21/84] p= 5 rho=0.5 lambda= 0.75 n= 50  noexist=0.000 agree=1.000 slope_cov=0.883 lam_cov=0.876
+[A 22/84] p=10 rho=0.5 lambda= 0.75 n= 50  noexist=0.000 agree=1.000 slope_cov=0.829 lam_cov=0.648
+[A 23/84] p= 5 rho=0.8 lambda= 0.75 n= 50  noexist=0.000 agree=1.000 slope_cov=0.880 lam_cov=0.850
+[A 24/84] p=10 rho=0.8 lambda= 0.75 n= 50  noexist=0.000 agree=1.000 slope_cov=0.836 lam_cov=0.676
+[A 25/84] p= 5 rho=0.0 lambda= 3.00 n= 50  noexist=0.000 agree=1.000 slope_cov=0.919 lam_cov=0.912
+[A 26/84] p=10 rho=0.0 lambda= 3.00 n= 50  noexist=0.000 agree=1.000 slope_cov=0.894 lam_cov=0.800
+[A 27/84] p= 5 rho=0.5 lambda= 3.00 n= 50  noexist=0.000 agree=1.000 slope_cov=0.927 lam_cov=0.910
+[A 28/84] p=10 rho=0.5 lambda= 3.00 n= 50  noexist=0.000 agree=1.000 slope_cov=0.893 lam_cov=0.816
+[A 29/84] p= 5 rho=0.8 lambda= 3.00 n= 50  noexist=0.000 agree=1.000 slope_cov=0.923 lam_cov=0.902
+[A 30/84] p=10 rho=0.8 lambda= 3.00 n= 50  noexist=0.000 agree=1.000 slope_cov=0.881 lam_cov=0.812
+[A 31/84] p= 5 rho=0.0 lambda=-1.00 n=100  noexist=0.008 agree=0.998 slope_cov=0.912 lam_cov=0.756
+[A 32/84] p=10 rho=0.0 lambda=-1.00 n=100  noexist=0.000 agree=1.000 slope_cov=0.888 lam_cov=0.566
+[A 33/84] p= 5 rho=0.5 lambda=-1.00 n=100  noexist=0.010 agree=1.000 slope_cov=0.916 lam_cov=0.747
+[A 34/84] p=10 rho=0.5 lambda=-1.00 n=100  noexist=0.004 agree=0.998 slope_cov=0.895 lam_cov=0.564
+[A 35/84] p= 5 rho=0.8 lambda=-1.00 n=100  noexist=0.006 agree=1.000 slope_cov=0.924 lam_cov=0.767
+[A 36/84] p=10 rho=0.8 lambda=-1.00 n=100  noexist=0.002 agree=1.000 slope_cov=0.887 lam_cov=0.544
+[A 37/84] p= 5 rho=0.0 lambda= 0.75 n=100  noexist=0.000 agree=1.000 slope_cov=0.929 lam_cov=0.890
+[A 38/84] p=10 rho=0.0 lambda= 0.75 n=100  noexist=0.000 agree=1.000 slope_cov=0.904 lam_cov=0.778
+[A 39/84] p= 5 rho=0.5 lambda= 0.75 n=100  noexist=0.000 agree=1.000 slope_cov=0.923 lam_cov=0.892
+[A 40/84] p=10 rho=0.5 lambda= 0.75 n=100  noexist=0.000 agree=1.000 slope_cov=0.896 lam_cov=0.784
+[A 41/84] p= 5 rho=0.8 lambda= 0.75 n=100  noexist=0.000 agree=1.000 slope_cov=0.932 lam_cov=0.884
+[A 42/84] p=10 rho=0.8 lambda= 0.75 n=100  noexist=0.000 agree=1.000 slope_cov=0.891 lam_cov=0.792
+[A 43/84] p= 5 rho=0.0 lambda= 3.00 n=100  noexist=0.000 agree=1.000 slope_cov=0.934 lam_cov=0.940
+[A 44/84] p=10 rho=0.0 lambda= 3.00 n=100  noexist=0.000 agree=1.000 slope_cov=0.929 lam_cov=0.878
+[A 45/84] p= 5 rho=0.5 lambda= 3.00 n=100  noexist=0.000 agree=1.000 slope_cov=0.935 lam_cov=0.936
+[A 46/84] p=10 rho=0.5 lambda= 3.00 n=100  noexist=0.000 agree=1.000 slope_cov=0.924 lam_cov=0.892
+[A 47/84] p= 5 rho=0.8 lambda= 3.00 n=100  noexist=0.000 agree=1.000 slope_cov=0.936 lam_cov=0.934
+[A 48/84] p=10 rho=0.8 lambda= 3.00 n=100  noexist=0.000 agree=1.000 slope_cov=0.930 lam_cov=0.878
+[A 49/84] p= 5 rho=0.0 lambda=-1.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.928 lam_cov=0.840
+[A 50/84] p=10 rho=0.0 lambda=-1.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.925 lam_cov=0.760
+[A 51/84] p= 5 rho=0.5 lambda=-1.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.936 lam_cov=0.852
+[A 52/84] p=10 rho=0.5 lambda=-1.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.922 lam_cov=0.732
+[A 53/84] p= 5 rho=0.8 lambda=-1.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.937 lam_cov=0.848
+[A 54/84] p=10 rho=0.8 lambda=-1.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.923 lam_cov=0.750
+[A 55/84] p= 5 rho=0.0 lambda= 0.75 n=200  noexist=0.000 agree=1.000 slope_cov=0.935 lam_cov=0.916
+[A 56/84] p=10 rho=0.0 lambda= 0.75 n=200  noexist=0.000 agree=1.000 slope_cov=0.927 lam_cov=0.870
+[A 57/84] p= 5 rho=0.5 lambda= 0.75 n=200  noexist=0.000 agree=1.000 slope_cov=0.939 lam_cov=0.920
+[A 58/84] p=10 rho=0.5 lambda= 0.75 n=200  noexist=0.000 agree=1.000 slope_cov=0.930 lam_cov=0.874
+[A 59/84] p= 5 rho=0.8 lambda= 0.75 n=200  noexist=0.000 agree=1.000 slope_cov=0.938 lam_cov=0.916
+[A 60/84] p=10 rho=0.8 lambda= 0.75 n=200  noexist=0.000 agree=1.000 slope_cov=0.923 lam_cov=0.860
+[A 61/84] p= 5 rho=0.0 lambda= 3.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.943 lam_cov=0.940
+[A 62/84] p=10 rho=0.0 lambda= 3.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.933 lam_cov=0.904
+[A 63/84] p= 5 rho=0.5 lambda= 3.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.935 lam_cov=0.940
+[A 64/84] p=10 rho=0.5 lambda= 3.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.939 lam_cov=0.912
+[A 65/84] p= 5 rho=0.8 lambda= 3.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.936 lam_cov=0.936
+[A 66/84] p=10 rho=0.8 lambda= 3.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.932 lam_cov=0.908
+[A 67/84] p= 5 rho=0.0 lambda=-1.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.947 lam_cov=0.902
+[A 68/84] p=10 rho=0.0 lambda=-1.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.940 lam_cov=0.856
+[A 69/84] p= 5 rho=0.5 lambda=-1.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.943 lam_cov=0.896
+[A 70/84] p=10 rho=0.5 lambda=-1.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.940 lam_cov=0.844
+[A 71/84] p= 5 rho=0.8 lambda=-1.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.944 lam_cov=0.890
+[A 72/84] p=10 rho=0.8 lambda=-1.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.943 lam_cov=0.852
+[A 73/84] p= 5 rho=0.0 lambda= 0.75 n=500  noexist=0.000 agree=1.000 slope_cov=0.951 lam_cov=0.936
+[A 74/84] p=10 rho=0.0 lambda= 0.75 n=500  noexist=0.000 agree=1.000 slope_cov=0.939 lam_cov=0.924
+[A 75/84] p= 5 rho=0.5 lambda= 0.75 n=500  noexist=0.000 agree=1.000 slope_cov=0.945 lam_cov=0.936
+[A 76/84] p=10 rho=0.5 lambda= 0.75 n=500  noexist=0.000 agree=1.000 slope_cov=0.939 lam_cov=0.922
+[A 77/84] p= 5 rho=0.8 lambda= 0.75 n=500  noexist=0.000 agree=1.000 slope_cov=0.945 lam_cov=0.934
+[A 78/84] p=10 rho=0.8 lambda= 0.75 n=500  noexist=0.000 agree=1.000 slope_cov=0.938 lam_cov=0.920
+[A 79/84] p= 5 rho=0.0 lambda= 3.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.949 lam_cov=0.948
+[A 80/84] p=10 rho=0.0 lambda= 3.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.942 lam_cov=0.932
+[A 81/84] p= 5 rho=0.5 lambda= 3.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.951 lam_cov=0.946
+[A 82/84] p=10 rho=0.5 lambda= 3.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.946 lam_cov=0.938
+[A 83/84] p= 5 rho=0.8 lambda= 3.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.944 lam_cov=0.946
+[A 84/84] p=10 rho=0.8 lambda= 3.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.944 lam_cov=0.944

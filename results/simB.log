@@ -1,0 +1,12 @@
+[B] UTPN-LL n=100 listo
+[B] UTPN-LL n=300 listo
+[B] UTPN-logit n=100 listo
+[B] UTPN-logit n=300 listo
+[B] Kumaraswamy n=100 listo
+[B] Kumaraswamy n=300 listo
+[B] Beta n=100 listo
+[B] Beta n=300 listo
+[B] UTPN-LL contam. n=100 listo
+[B] UTPN-LL contam. n=300 listo
+Error: unexpected ',' in "names(Qh),"
+Execution halted

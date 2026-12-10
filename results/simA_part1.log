@@ -1,0 +1,17 @@
+[A  1/84] p= 1 rho=0.0 lambda=-1.00 n= 50  noexist=0.032 agree=0.996 slope_cov=0.901 lam_cov=0.851
+[A  2/84] p= 1 rho=0.0 lambda= 0.75 n= 50  noexist=0.000 agree=1.000 slope_cov=0.914 lam_cov=0.940
+[A  3/84] p= 1 rho=0.0 lambda= 3.00 n= 50  noexist=0.000 agree=1.000 slope_cov=0.918 lam_cov=0.944
+[A  4/84] p= 1 rho=0.0 lambda=-1.00 n=100  noexist=0.012 agree=1.000 slope_cov=0.925 lam_cov=0.885
+[A  5/84] p= 1 rho=0.0 lambda= 0.75 n=100  noexist=0.000 agree=1.000 slope_cov=0.954 lam_cov=0.952
+[A  6/84] p= 1 rho=0.0 lambda= 3.00 n=100  noexist=0.000 agree=1.000 slope_cov=0.932 lam_cov=0.936
+[A  7/84] p= 1 rho=0.0 lambda=-1.00 n=200  noexist=0.002 agree=1.000 slope_cov=0.940 lam_cov=0.912
+[A  8/84] p= 1 rho=0.0 lambda= 0.75 n=200  noexist=0.000 agree=1.000 slope_cov=0.960 lam_cov=0.954
+[A  9/84] p= 1 rho=0.0 lambda= 3.00 n=200  noexist=0.000 agree=1.000 slope_cov=0.948 lam_cov=0.960
+[A 10/84] p= 1 rho=0.0 lambda=-1.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.942 lam_cov=0.928
+[A 11/84] p= 1 rho=0.0 lambda= 0.75 n=500  noexist=0.000 agree=1.000 slope_cov=0.942 lam_cov=0.952
+[A 12/84] p= 1 rho=0.0 lambda= 3.00 n=500  noexist=0.000 agree=1.000 slope_cov=0.946 lam_cov=0.958
+[A 13/84] p= 5 rho=0.0 lambda=-1.00 n= 50  noexist=0.006 agree=0.998 slope_cov=0.870 lam_cov=0.640
+Error in FUN(x, aperm(array(STATS, dims[perm]), order(perm)), ...) : 
+  non-numeric argument to binary operator
+Calls: sweep
+Execution halted

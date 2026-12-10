@@ -1,0 +1,80 @@
+== I1: informacion esperada (formula) vs -E[Hessiano] por Monte Carlo ==
+lambda=-1.00  max error relativo = 0.0100
+lambda= 0.75  max error relativo = 0.0275
+lambda= 3.00  max error relativo = 0.0093
+
+== I2: det de la informacion por observacion (log sigma, lambda), a*v - m1^2 ==
+                 [,1]      [,2]     [,3]     [,4]     [,5]    [,6]    [,7]
+lambda      -20.00000 -10.00000 -5.00000 -2.00000 -1.00000 0.00000 0.75000
+det           0.00000   0.00000  0.00012  0.00397  0.01788 0.09014 0.28992
+lambda4_det   0.00943   0.03197  0.07442  0.06347  0.01788 0.00000 0.09173
+                 [,8]     [,9] [,10]
+lambda        3.00000    6.000    10
+det           1.83982    2.000     2
+lambda4_det 149.02574 2591.998 20000
+
+== I3: sd empirica del MLE vs sd asintotica (n = 200, covariable centrada) ==
+lambda=-1.00  inexistentes=  1  sd emp: 0.2565 0.0560 0.1159 0.8389
+                              sd asin: 0.2360 0.0547 0.1185 0.6423
+lambda= 0.75  inexistentes=  0  sd emp: 0.0967 0.0419 0.0848 0.2272
+                              sd asin: 0.0980 0.0393 0.0852 0.2219
+lambda= 3.00  inexistentes=  0  sd emp: 0.0512 0.0195 0.0445 0.1745
+                              sd asin: 0.0518 0.0200 0.0434 0.1730
+Inversa de la informacion con covariables centradas (lambda=0.75): bloque pendientes-lambda
+         [,1]     [,2]    [,3]
+[1,] 0.001547 0.000307 0.00000
+[2,] 0.000307 0.007251 0.00000
+[3,] 0.000000 0.000000 0.04923
+
+== I4: ARE (var rq / var MLE). type 1 = pendientes, type 2 = cuantil en la media ==
+     lambda type p0.05  p0.1 p0.25  p0.5 p0.75   p0.9  p0.95
+[1,]  -1.00    1 1.868 1.606 1.669 2.535 5.431 14.255 28.997
+[2,]   0.75    1 1.822 1.550 1.630 2.704 6.976 22.370 49.991
+[3,]   3.00    1 2.278 1.754 1.512 1.915 3.745 10.594 25.193
+[4,]   6.00    1 2.903 2.094 1.584 1.658 2.488  4.987  8.947
+[5,]  -1.00    2 1.543 1.561 1.479 1.337 1.791  3.690  6.962
+[6,]   0.75    2 1.584 1.499 1.524 1.377 1.431  2.349  4.054
+[7,]   3.00    2 1.864 1.587 1.511 1.562 1.482  1.584  1.916
+[8,]   6.00    2 1.898 1.605 1.513 1.571 1.513  1.605  1.898
+null device 
+          1 
+
+Validacion ARE pendiente (lambda = 0.75, n = 500, 400 replicas):
+  p=0.5: empirica 2.629  teorica 2.704
+  p=0.9: empirica 23.797  teorica 22.370
+
+== I5: cobertura de IC 95% delta para Q_p(x), x en la media y en el percentil 95 de x ==
+lambda=-1.00 n= 50  inexistentes= 14  cobertura (p=.1,.5,.9 x media/p95): 0.920 0.895 0.938 0.920 0.951 0.930
+                     lambda-hat < -30: 10 (de ellos inexistentes: 10); max|puntuacion| 9.9e-11, no aceptados 0
+lambda=-1.00 n=200  inexistentes=  1  cobertura (p=.1,.5,.9 x media/p95): 0.934 0.956 0.948 0.948 0.946 0.948
+                     lambda-hat < -30: 0 (de ellos inexistentes: 0); max|puntuacion| 7.1e-12, no aceptados 0
+lambda= 0.75 n= 50  inexistentes=  0  cobertura (p=.1,.5,.9 x media/p95): 0.930 0.936 0.954 0.938 0.948 0.934
+                     lambda-hat < -30: 0 (de ellos inexistentes: 0); max|puntuacion| 9.4e-11, no aceptados 0
+lambda= 0.75 n=200  inexistentes=  0  cobertura (p=.1,.5,.9 x media/p95): 0.930 0.948 0.930 0.940 0.930 0.940
+                     lambda-hat < -30: 0 (de ellos inexistentes: 0); max|puntuacion| 9.0e-11, no aceptados 0
+lambda= 3.00 n= 50  inexistentes=  0  cobertura (p=.1,.5,.9 x media/p95): 0.932 0.938 0.952 0.938 0.906 0.928
+                     lambda-hat < -30: 0 (de ellos inexistentes: 0); max|puntuacion| 1.8e-13, no aceptados 0
+lambda= 3.00 n=200  inexistentes=  0  cobertura (p=.1,.5,.9 x media/p95): 0.944 0.948 0.928 0.958 0.942 0.958
+                     lambda-hat < -30: 0 (de ellos inexistentes: 0); max|puntuacion| 9.8e-11, no aceptados 0
+
+== I6: bodyfat, UTPN log-log (log sigma = x'gamma, covariables centradas) ==
+logLik escala y: 460.567 
+                est se_esperada se_observada
+(Intercept) -1.5342      0.0410       0.0410
+AGEc        -0.0253      0.0058       0.0059
+BMIc        -0.0476      0.0034       0.0034
+MALE         0.4955      0.0186       0.0186
+IPAQ1        0.0719      0.0272       0.0269
+IPAQ2        0.1454      0.0261       0.0258
+lambda       6.3423      0.2662       0.2662
+Correlacion asintotica entre lambda y las pendientes (debe ser 0): 0 
+null device 
+          1 
+
+Q_0.9 mujeres sedentarias 46 anos (IMC 20, 25, 29): delta vs bootstrap percentil
+    est     lo     hi boot_lo boot_hi
+ 0.3795 0.3591 0.3999  0.3586  0.3998
+ 0.4660 0.4473 0.4844  0.4472  0.4850
+ 0.5319 0.5105 0.5529  0.5105  0.5540
+
+Listo.

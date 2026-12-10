@@ -1,0 +1,2 @@
+n = 100: R(delta_E) > 2 in 299 of 300; R >= 2 in 299; min R = 1.987, median R = 3.783, max R = 5.266; max |gradient| = 5.6e-06
+n = 300: R(delta_E) > 2 in 300 of 300; R >= 2 in 300; min R = 2.991, median R = 4.051, max R = 5.012; max |gradient| = 2.6e-05

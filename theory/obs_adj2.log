@@ -1,0 +1,4 @@
+lambda=0.75 n= 50 valid(all three finite)=298  bias ML=0.501  expected-adj=-0.106  observed-adj=0.112 | rmse 0.633 0.621 0.368
+lambda=0.75 n=100 valid(all three finite)=300  bias ML=0.249  expected-adj=-0.033  observed-adj=-0.019 | rmse 0.413 0.408 0.400
+lambda=3.00 n= 50 valid(all three finite)=300  bias ML=0.437  expected-adj=0.060  observed-adj=-0.987 | rmse 0.625 0.418 1.589
+lambda=3.00 n=100 valid(all three finite)=300  bias ML=0.205  expected-adj=0.031  observed-adj=0.042 | rmse 0.347 0.273 0.274

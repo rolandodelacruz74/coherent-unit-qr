@@ -1,0 +1,8 @@
+lambda=0.75 n= 50 retained=298/300 | bias ML=0.501 expA=-0.107 obsA=-0.042 | rmse ML=0.633 expA=0.621 obsA=0.539
+    excluded: ML<-20: 0, expA<-20: 2, obsA<-20: 1, obsA failed: 0, error: 0
+lambda=0.75 n=100 retained=300/300 | bias ML=0.249 expA=-0.033 obsA=-0.014 | rmse ML=0.413 expA=0.408 obsA=0.401
+    excluded: ML<-20: 0, expA<-20: 0, obsA<-20: 0, obsA failed: 0, error: 0
+lambda=3.00 n= 50 retained=300/300 | bias ML=0.437 expA=0.060 obsA=0.081 | rmse ML=0.625 expA=0.418 obsA=0.420
+    excluded: ML<-20: 0, expA<-20: 0, obsA<-20: 0, obsA failed: 0, error: 0
+lambda=3.00 n=100 retained=300/300 | bias ML=0.205 expA=0.031 obsA=0.043 | rmse ML=0.347 expA=0.273 obsA=0.274
+    excluded: ML<-20: 0, expA<-20: 0, obsA<-20: 0, obsA failed: 0, error: 0

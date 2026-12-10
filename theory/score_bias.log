@@ -1,0 +1,8 @@
+p= 5 lambda=0.75 n=100 | alpha: mean  -5.627 (se 0.078) target  -5.748 | lambda: mean  -1.035 (se 0.017) target  -0.998
+p= 5 lambda=0.75 n=400 | alpha: mean  -5.584 (se 0.078) target  -5.748 | lambda: mean  -0.984 (se 0.016) target  -0.998
+p= 5 lambda=3.00 n=100 | alpha: mean  -7.119 (se 0.101) target  -7.046 | lambda: mean  -0.708 (se 0.012) target  -0.682
+p= 5 lambda=3.00 n=400 | alpha: mean  -6.825 (se 0.098) target  -7.046 | lambda: mean  -0.659 (se 0.011) target  -0.682
+p=10 lambda=0.75 n=100 | alpha: mean -11.177 (se 0.111) target -11.497 | lambda: mean  -2.143 (se 0.025) target  -1.996
+p=10 lambda=0.75 n=400 | alpha: mean -11.331 (se 0.116) target -11.497 | lambda: mean  -2.024 (se 0.025) target  -1.996
+p=10 lambda=3.00 n=100 | alpha: mean -14.267 (se 0.144) target -14.092 | lambda: mean  -1.432 (se 0.017) target  -1.364
+p=10 lambda=3.00 n=400 | alpha: mean -13.987 (se 0.141) target -14.092 | lambda: mean  -1.362 (se 0.016) target  -1.364

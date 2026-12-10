@@ -1,0 +1,63 @@
+== (a) sdac: n = 239  R iid = 1.414  R(delta_E) = 1.371 
+                 ML     Adj     SE        z
+(Intercept) -1.6928 -1.6816 0.0788 -21.3445
+age         -0.1245 -0.1244 0.0312  -3.9864
+male        -0.0700 -0.0700 0.0774  -0.9048
+chemo       -0.3166 -0.3160 0.0833  -3.7930
+lambda       1.0620  1.0333 0.1804   5.7286
+IC 95% perfil ajustado lambda: 0.642 1.365   Phi(lambda_hat) = 0.849 
+logLik UTPN log-log (escala y): 195.22 
+Log-verosimilitud (todos con 5 parametros):
+       UW log-log          UW logit      UGHN log-log              Beta 
+           199.89            199.84            195.83            195.36 
+     UTPN log-log        UTPN logit Kumaraswamy logit 
+           195.22            195.17            192.14 
+Shapiro-Wilk residuos cuantilicos: UTPN-LL p = 0.00381   UW-LL p = 0.388 
+
+CV 10-fold x 5, perdida check (x 1e3):
+      method
+p        Beta Kumaraswamy (sep.) Linear QR loglog(y) UTPN logit (sep.)
+  0.1  22.620             23.167              22.998            22.549
+  0.25 37.695             37.815              38.434            38.448
+  0.5  44.084             44.184              44.169            44.160
+  0.75 33.130             33.446              33.283            32.924
+  0.9  16.937             17.082              17.390            16.923
+      method
+p      UTPN-LL (single) UW-LL (single)
+  0.1            22.543         22.423
+  0.25           38.432         38.149
+  0.5            44.110         43.909
+  0.75           32.947         32.810
+  0.9            16.955         16.718
+Cobertura:
+      method
+p       Beta Kumaraswamy (sep.) Linear QR loglog(y) UTPN logit (sep.)
+  0.1  0.072              0.072               0.106             0.097
+  0.25 0.240              0.245               0.254             0.229
+  0.5  0.541              0.549               0.500             0.486
+  0.75 0.779              0.783               0.745             0.775
+  0.9  0.903              0.905               0.897             0.930
+      method
+p      UTPN-LL (single) UW-LL (single)
+  0.1             0.096          0.090
+  0.25            0.229          0.235
+  0.5             0.487          0.505
+  0.75            0.777          0.770
+  0.9             0.932          0.905
+null device 
+          1 
+
+== (b) water: n = 3457  R iid = 3.35  R(delta_E) = 2.067 
+Perfil UTPN (log-log) en lambda vs frontera potencia ( 3894.16 ):
+                    [,1]     [,2]     [,3]     [,4]     [,5]     [,6]     [,7]
+lambda          -200.000 -100.000  -50.000  -20.000  -10.000   -5.000   -2.000
+profile_logLik  3894.156 3894.147 3894.112 3893.863 3892.908 3888.488 3857.885
+gap_to_boundary   -0.003   -0.012   -0.046   -0.296   -1.251   -5.670  -36.274
+                    [,8]      [,9]
+lambda             0.000     2.000
+profile_logLik  3612.310  1358.409
+gap_to_boundary -281.848 -2535.750
+UW log-log: logLik = 3986.68   forma lambda = 1.189  (IC 95%: 1.162 1.218 )
+UW con forma 1 = frontera potencia: logLik = 3894.16 
+
+Listo.

@@ -4,7 +4,7 @@
 suppressMessages(library(parallel)); options(warn = -1)
 source("R/sim_functions.R")
 RNGkind("L'Ecuyer-CMRG"); set.seed(404)
-SCR <- "/tmp/claude-0/-home-claude/8456072c-69cc-540a-aaf8-d0ef50e021d4/scratchpad/recomp/"
+SCR <- "results/recomp/"; dir.create(SCR, showWarnings = FALSE, recursive = TRUE)
 loga  <- function(l) log(mom(l)$a)
 dloga <- function(l) a_prime(l) / mom(l)$a   # a'(lambda)/a(lambda), forma estable (sim_functions.R)
 fit_adj <- function(z, X, p, starts = c(-2, 0, 2, 6)) {     # as in 09b

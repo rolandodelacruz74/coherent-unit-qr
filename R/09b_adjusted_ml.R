@@ -8,6 +8,7 @@
 # =====================================================================
 suppressMessages(library(parallel)); options(warn = -1)
 source("R/sim_functions.R")
+dir.create("results/scratch", showWarnings = FALSE, recursive = TRUE)
 RNGkind("L'Ecuyer-CMRG"); set.seed(404)
 loga  <- function(l) log(mom(l)$a)
 dloga <- function(l) a_prime(l) / mom(l)$a   # a'(lambda)/a(lambda), forma estable (sim_functions.R)
@@ -55,7 +56,7 @@ for (pp in c(5, 10)) for (lam in c(-1, 0.75, 3)) for (n in c(50, 100, 200)) {
     cov_wald_adj = mean(M[ok, 3], na.rm = TRUE), cov_prof_adj = mean(M[ok, 4], na.rm = TRUE), cov_wald_mle = mean(M[ok, 5], na.rm = TRUE),
     n_err = sum(is.na(M[, 1])), div_mle = sum(M[, 1] < -20, na.rm = TRUE), div_adj = sum(M[, 2] < -20, na.rm = TRUE),
     div_adj_only = sum(M[, 2] < -20 & M[, 1] >= -20, na.rm = TRUE)))
-  saveRDS(M, sprintf("/tmp/claude-0/-home-claude/8456072c-69cc-540a-aaf8-d0ef50e021d4/scratchpad/adjM_%d_%g_%d.rds", pp, lam, n))
+  saveRDS(M, sprintf("results/scratch/adjM_%d_%g_%d.rds", pp, lam, n))
   print(tail(res, 1), digits = 3)
 }
-write.csv(res, "/tmp/claude-0/-home-claude/8456072c-69cc-540a-aaf8-d0ef50e021d4/scratchpad/adjusted_likelihood_ml.csv", row.names = FALSE)
+write.csv(res, "results/adjusted_likelihood_ml.csv", row.names = FALSE)

@@ -3,3 +3,7 @@
 .DS_Store
 *.Rproj.user
 __pycache__/
+results/scratch/
+python/sjs_logaD_grid.npz
+python/out_p*.csv
+python/jeffreys_tables.csv

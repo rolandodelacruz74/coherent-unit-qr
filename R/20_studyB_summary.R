@@ -22,7 +22,7 @@
 # =====================================================================
 O <- readRDS("results/simB_adj_reps_polished.rds")   # estimates polished to |score| < 1e-10 (33_polish_estimates.R)
 old <- read.csv("results/adjusted_likelihood_ml.csv")
-SCR <- "/tmp/claude-0/-home-claude/8456072c-69cc-540a-aaf8-d0ef50e021d4/scratchpad/"
+SCR <- "results/scratch/"; dir.create(SCR, showWarnings = FALSE, recursive = TRUE)
 tol <- 1e-6; rows <- list(); cond <- list(); sens <- list(); dom <- list()
 for (o in O) {
   M <- o$M; lam <- o$lambda; M <- M[!is.na(M[, "l0"]), , drop = FALSE]; N <- nrow(M)

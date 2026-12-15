@@ -1,6 +1,6 @@
 # Appendix B: Table tab:obs-adj and tab:profile-ml with the likelihood criterion for ML and adjusted
 # estimators (from 16_recomp_B2B4.R output and 18_studyB_uncond.R output, same data sets).
-SCR <- "/tmp/claude-0/-home-claude/8456072c-69cc-540a-aaf8-d0ef50e021d4/scratchpad/recomp/"
+SCR <- "results/recomp/"; dir.create(SCR, showWarnings = FALSE, recursive = TRUE)
 ## ML and adjusted estimates, and the Wald (expected/observed information) and profile coverage indicators, are those
 ## polished to |score| < 1e-10 (33_polish_estimates.R, results/simB_adj_reps_polished.rds); the observed-information
 ## adjusted estimator (column obs) is the Nelder--Mead output of 16_recomp_B2B4.R.

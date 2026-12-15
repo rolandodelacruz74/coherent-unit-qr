@@ -16,7 +16,7 @@
 ## (de T_j (s + T_{j+1}) = j: T2 - 2 T1 = P1 (T2 - T3), 2 T2 - T3 - T1 = {...}/s^3), que no restan
 ## cantidades casi iguales. Para lambda >= LAM_CF se usan las formulas directas.
 ## Validado contra mpmath (80 digitos) en lambda en [-1000, 10]: error relativo maximo
-## 2e-13 (a v - mu1^2), 7e-10 (b_A), <= 2e-14 en lo demas. Ver /tmp/claude-0/r5/num/.
+## 2e-13 (a v - mu1^2), 7e-10 (b_A), <= 2e-14 en lo demas.
 ## ---------------------------------------------------------------------
 LAM_CF <- -1
 cf_T <- function(s, J = 5) {                 # T_1..T_J para s > 0 (vector)

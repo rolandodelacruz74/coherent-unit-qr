@@ -1,5 +1,5 @@
 # =====================================================================
-# Polishing of the estimates of Studies A and B (paper 1, Section 6.1).
+# Polishing of the estimates of Studies A and B (Sections S4.1 and S6.5).
 # BFGS with reltol 1e-12 can stop short of the maximizer when R(delta_E) is
 # close to 2 and lambda-hat is very negative (flat profile log-likelihood).
 # Every estimate of an existing estimator (hierarchical classification of

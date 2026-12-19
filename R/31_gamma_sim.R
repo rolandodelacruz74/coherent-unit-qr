@@ -1,7 +1,7 @@
 # =====================================================================
-# Distribution of Gamma = q'H^{-1}q/4 (Section 4) in data sets of the Study A
+# Distribution of Gamma = q'H^{-1}q/4 (Section 4.2) in data sets of the Study A
 # design with lambda = -1, rho = 0, p in {1,5,10}, n in {50,200}, 3000 data sets
-# per setting, among those with R(delta_E) in (1.8, 2.3) (Appendix B.2).
+# per setting, among those with R(delta_E) in (1.8, 2.3) (Section S6.4).
 # Usage (from the repository root): Rscript R/31_gamma_sim.R > results/gamma_sim.log
 # =====================================================================
 source("R/sim_functions.R"); options(warn = -1); set.seed(11)

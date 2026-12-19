@@ -1,4 +1,4 @@
-# Appendix B: Table tab:obs-adj and tab:profile-ml with the likelihood criterion for ML and adjusted
+# Supplementary Material: Tables S12 (tab:obs-adj) and S16 (tab:profile-ml) with the likelihood criterion for ML and adjusted
 # estimators (from 16_recomp_B2B4.R output and 18_studyB_uncond.R output, same data sets).
 SCR <- "results/recomp/"; dir.create(SCR, showWarnings = FALSE, recursive = TRUE)
 ## ML and adjusted estimates, and the Wald (expected/observed information) and profile coverage indicators, are those

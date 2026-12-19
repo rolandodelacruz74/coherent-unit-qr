@@ -1,4 +1,4 @@
-## Verification of Proposition prop:bias (Section 5.3):
+## Verification of Proposition prop:bias (Section 4.4, Proposition S7):
 ## (1) full-design Cox--Snell bias of lambda-hat equals {p b(lambda) + b0(lambda)}/n for a centered design;
 ## (2) adding the gradient of -(p/2) log a(lambda) gives {p b_A + b0}/n;
 ## (3) adding the expected gradient of -(1/2) log det j_dd gives b0/n.

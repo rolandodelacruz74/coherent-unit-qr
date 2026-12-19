@@ -1,4 +1,4 @@
-## Recompute Appendix B.2 (intervals for lambda based on l) and B.4 (observed-information adjustment)
+## Recompute Section S6.15 (intervals for lambda based on l) and Section S6.10 (observed-information adjustment)
 ## on exactly the data sets of Study B (script 09b_adjusted_ml.R, seed 404, mc.cores = 2),
 ## by reproducing its RNG sequence: same make_design calls and mclapply calls in the same order.
 suppressMessages(library(parallel)); options(warn = -1)

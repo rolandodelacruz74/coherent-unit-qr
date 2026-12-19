@@ -1,5 +1,5 @@
 # =====================================================================
-# Hierarchical existence classification (paper 1, Section 6 and Appendix B)
+# Hierarchical existence classification (Section 5 and Section S6.5)
 #  (i)   R(delta_E) < 2: the maximum likelihood estimator exists
 #        (Theorem thm:exist-reg(iii)), whatever the numerical likelihood
 #        comparison gives; if the optimizer did not find a point above

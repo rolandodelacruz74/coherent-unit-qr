@@ -1,4 +1,4 @@
-## Example ex:counter (Section 4): exact construction with R_n = 2 (Delta = 0, Gamma > 1)
+## Example ex:counter (Section S3.3, Example S2): exact construction with R_n = 2 (Delta = 0, Gamma > 1)
 ## and the variant with R_n = 2.001 (Delta = 0.001). Reproducible with set.seed(3).
 source("R/sim_functions.R"); options(warn = -1)
 build <- function(target) {

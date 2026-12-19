@@ -1,4 +1,4 @@
-## Figures 1 and 2 of paper 1 (body fat and stem cell centiles), revised for legibility.
+## Figure 1 and Figure S3 (body fat and stem cell centiles), revised for legibility.
 ## Body fat: UTPN log-log model (fit and delta bands as in 05_inference.R, section I6).
 ## Stem cells: unit-Weibull log-log model (as in apps_extra.R).
 ## Run from the repository root: Rscript R/fig_paper1_centiles.R [output_dir]
@@ -69,7 +69,7 @@ for (male in 0:1) {
 }
 dev.off()
 
-## ---------------- Figure 2: stem cells ----------------
+## ---------------- Figure S3: stem cells ----------------
 source("R/models.R")
 load("data/sdac.rda"); y <- sdac$rcd
 Xraw <- data.frame(age = sdac$age, male = (sdac$gender == "M") * 1, chemo = sdac$chemo)

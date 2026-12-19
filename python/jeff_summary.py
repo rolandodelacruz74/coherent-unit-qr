@@ -1,4 +1,4 @@
-"""Tables S1 and S2 of the Supporting Information (Study B, second part) from the output of jeff_sim.py.
+"""Tables S10 and S11 of the Supplementary Material (Study B, second part) from the output of jeff_sim.py.
 Usage: python jeff_summary.py out_p5.csv out_p10.csv
 Wald intervals use the expected information at the estimate; with an intercept in the design,
 var(lambda-hat) = a(lambda) / {n (a v - mu1^2)(lambda)}, read from sjs_logaD_grid.npz."""

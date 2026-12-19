@@ -1,4 +1,4 @@
-"""Revision analyses (SJS, Dec 2026): (1) joint Wald test of common slopes in linear quantile
+"""Additional analyses (Dec 2026): (1) joint Wald test of common slopes in linear quantile
 regression of loglog(y) (Koenker-Bassett 1982; Hendricks-Koenker 1992 sandwich with Hall-Sheather
 bandwidth) and its pairs-bootstrap version; (2) other members of the class for the body fat data;
 (3) unit-Weibull log-log model with 1/lambda(x) linear in the covariates."""

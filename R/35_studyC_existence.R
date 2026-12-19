@@ -1,12 +1,12 @@
 # =====================================================================
 # Study C (paper 1): existence of the estimators in each replicate and
-# sensitivity of Tables tab:simB and tab:simC-het to the replicates in which
+# sensitivity of Tables S6 (tab:simC-full) and S7 (tab:simC-het) to the replicates in which
 # the UTPN log-log maximum likelihood estimator does not exist.
 # Regenerates exactly the replicates of 06_simulation.R (study "B", models
 # (1)-(5)) and of 19_studyC_het.R (model (6)), with the same seeds and the
 # same parallel streams (mc.cores = 2), and records per replicate:
 #  - the RMSE of each method, as in those scripts (reproduction check);
-#  - R(delta_E) and the hierarchical classification of Section 6:
+#  - R(delta_E) and the hierarchical classification of Section 5:
 #    (i) R < 2: exists (Theorem thm:exist-reg(iii)); (ii) optimizer or
 #    profile on LGRID above ell_E + 1e-6: exists; (iii) nonexistence
 #    indicated numerically;

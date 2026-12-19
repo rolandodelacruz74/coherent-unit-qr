@@ -1,4 +1,4 @@
-## Check of the score bias underlying Proposition prop:bias (Section 5.3).
+## Check of the score bias underlying Proposition prop:bias (Section 4.4, Proposition S7).
 ## With centered covariates, profiling the slopes delta at the true (alpha0, lambda0) biases the
 ## scores of psi = (alpha, lambda) by -(1/2) tr{ I_dd^{-1} E d_psi l_dd } + O(n^{-1/2}), that is
 ##   alpha:  -p (4 mu2 - lambda mu1) / (2a),      lambda:  -p mu1 / (2a).
